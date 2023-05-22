@@ -1,0 +1,1 @@
+This is an image gallery project. Users can see images in this gallery and can search the particular image. HTML5, CSS3, JAVASCRIPT are used in creating this project.
